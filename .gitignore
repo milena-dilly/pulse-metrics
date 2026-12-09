@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Local data
+analytics.duckdb
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Frontend
+node_modules/
+dist/
